@@ -8,4 +8,4 @@
 * **Tools**　Cocos2d-xフレームワークが使用するプログラムが保存されている
 
 Welcome to the 02HelloWorld wiki!
-[Next Page](folderlist_filelist.md)
+[Next Page](folderlist_filelist)
